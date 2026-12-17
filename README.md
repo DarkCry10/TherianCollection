@@ -5,6 +5,7 @@ Archivo editorial, musical y narrativo de una colección complementaria de la Er
 ## Sitio
 
 - `index.html`: página principal de las tres etapas animales, las nueve pistas, las portadas y las conexiones narrativas con otros proyectos de DarkCry 1.0.
+- `assets/therian-collection-triptych.webp`: ilustración editorial principal del relanzamiento, con el perro y máscara azul, el gato y máscara violeta y el león adulto (*Panthera leo*) y máscara carmesí.
 - `EVOLUCION-THERIAN.md`: documento editorial ampliado con la línea transversal por edades, los significados de cada animal, los fragmentos líricos seleccionados y la dirección visual de las máscaras.
 - **Doggy / Wao:** etapa más joven; necesidad afectiva, fidelidad, obediencia y relación con la autoridad.
 - **Kitty / Miau:** 18–19 años; exploración, juego, astucia e iniciativa entre pares.
