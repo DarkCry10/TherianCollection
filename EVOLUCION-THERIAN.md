@@ -143,3 +143,10 @@ La transformación no equivale a sanar. Panthera puede sentirse libre, segura y 
 - Máscara de perro: Marie Andree-Eysn, 1904, dominio público — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andree-Eysn(1910)-p172-fig140-Tierkopfmaske.png).
 - Máscara de gato: SSW.Regina, 2015, CC BY-SA 4.0 — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Máscara_de_gato_de_Carnaval_de_Venecia.jpg).
 - Máscara de león: Monica Moscol Cifuentes, 2014, CC BY-SA 4.0 — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mascara_Leon.jpg).
+
+
+## Arte editorial del relanzamiento
+
+El tríptico que encabeza el sitio está alojado de forma permanente en el repositorio como `assets/therian-collection-triptych.webp`. Presenta las tres transformaciones en una sola imagen: perro/máscara azul (Doggy), gato/máscara violeta (Kitty) y león adulto/máscara carmesí (Panthera leo). La composición se utiliza como identidad gráfica transversal de la colección; no se registra como portada de una pista ni como canción adicional.
+
+La página principal, las tarjetas sociales Open Graph y Twitter, y el README apuntan a este archivo local para que el arte siga disponible aunque caduquen los enlaces de generación externos.
