@@ -4,20 +4,33 @@ Archivo editorial, musical y narrativo de una colección complementaria de la Er
 
 ## Sitio
 
-- `index.html`: página principal de las tres ramas animales, sus nueve pistas y portadas originales, además de sus relaciones narrativas con otros proyectos de DarkCry 1.0.
-- **Doggy / Wao:** obediencia, fidelidad, deseo y autoridad.
-- **Kittens / Miau:** juego, persecución doméstica y tensión de los límites.
-- **Panthera / Feral:** instinto, fuerza y afirmación territorial.
+- `index.html`: página principal de las tres etapas animales, las nueve pistas, las portadas y las conexiones narrativas con otros proyectos de DarkCry 1.0.
+- `EVOLUCION-THERIAN.md`: documento editorial ampliado con la línea transversal por edades, los significados de cada animal, los fragmentos líricos seleccionados y la dirección visual de las máscaras.
+- **Doggy / Wao:** etapa más joven; necesidad afectiva, fidelidad, obediencia y relación con la autoridad.
+- **Kitty / Miau:** 18–19 años; exploración, juego, astucia e iniciativa entre pares.
+- **Panthera / Feral:** 20–22 años; afirmación adulta, autonomía del deseo y fuerza territorial. La referencia zoológica visual de la renovación es el león, **Panthera leo**.
 
-La identidad del sitio conserva el lenguaje Hyperpop rojo/azul, las huellas laterales y una galería homogénea con las nueve portadas originales. `I Can be you grrr` es la novena pista de la colección; su portada se integra en la rama Panthera / Feral y también aparece en la galería general de las nueve canciones.
+La progresión perro → gato → Panthera es una línea transversal de crecimiento del protagonista. No debe confundirse con el orden de publicación o reproducción de la playlist: las pistas pueden aparecer intercaladas y la numeración conserva su función de catálogo.
 
-## Criterios editoriales
+## Renovación de Grrr
 
-1. La clasificación perro → gato → Panthera se presenta como lectura simbólica, no como cronología autónoma obligatoria.
-2. La variante de Miau Miau se conserva como variante de portada, no como pista adicional.
-3. Las duraciones individuales se transcriben según la documentación disponible. El total declarado es 24:17, mientras que la suma de los tiempos individuales listados da 24:14; la diferencia de tres segundos queda pendiente de verificación.
-4. Los términos “disociación”, “anestesia” y “metamorfosis” se utilizan como lenguaje simbólico del universo, no como diagnósticos clínicos.
-5. Las situaciones con asimetrías de edad, poder o consentimiento se describen críticamente, sin presentarlas como modelos de conducta.
+La antigua **Grrr grrr V2** queda sustituida por la versión definitiva **Grrr grrr (Savage)**.
+
+- Enlace de escucha: https://suno.com/song/f9735b92-f0d5-4b3c-83f0-f4e56eb8f02d
+- La letra cambia el arco de la canción: comienza con “I can be your girl” y termina con “I can wreck your world”, “I don't play your girl” y “I can devour all the world”.
+- La vulnerabilidad y la culpa dejan de ser el motor emocional de esta versión; el personaje se expresa desde la iniciativa y la afirmación adulta. Esto no convierte las transgresiones narradas en conductas moralmente neutras ni equivale a una curación automática.
+- La duración de la nueva versión y el total actualizado de la playlist quedan pendientes de confirmar. No se conserva el tiempo de la V2 como si correspondiera a la nueva grabación.
+- La ilustración de la máscara de león en la página funciona como referencia visual temporal; no se presenta como portada oficial de la nueva canción.
+
+## Criterios editoriales y visuales
+
+1. La línea de edad se presenta como cronología transversal: Doggy (etapa más joven), Kitty (18–19) y Panthera (20–22).
+2. La rama Doggy se contextualiza críticamente por su asimetría de edad y autoridad; no se romantiza ni se ilustra con estética sensual.
+3. Las referencias visuales de máscaras se acreditan junto a cada imagen. Los acabados más teatrales o sensuales se reservan a las etapas adultas.
+4. Panthera se ilustra específicamente como león (**Panthera leo**), no como una pantera negra genérica.
+5. La variante de Miau Miau se conserva como variante de portada, no como pista adicional.
+6. Los términos “disociación”, “anestesia” y “metamorfosis” se utilizan como lenguaje simbólico del universo, no como diagnósticos clínicos.
+7. Las situaciones con asimetrías de edad, poder o consentimiento se describen críticamente, sin presentarlas como modelos de conducta.
 
 ## Publicación con GitHub Pages
 
@@ -28,7 +41,7 @@ El archivo de entrada está en la raíz como `index.html`. Para publicar:
 3. Elegir la rama **main** y la carpeta **/(root)**.
 4. Guardar y verificar el despliegue.
 
-La página es estática y no requiere proceso de compilación; las portadas se sirven desde la biblioteca visual del portal principal.
+La página es estática y no requiere proceso de compilación; las portadas originales se sirven desde la biblioteca visual del portal principal.
 
 ## Proyecto matriz
 
